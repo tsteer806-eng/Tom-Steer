@@ -2,7 +2,7 @@
   "competition": "South Central Open - Men's Division 1 North",
   "sourceUrl": "https://www.oxfordhc.org/teams/259935/league-table?tableId=191993",
   "fixturesSourceUrl": "https://www.oxfordhc.org/teams/259935/fixtures-results",
-  "fetchedAt": "2026-12-06T17:32:50.361Z",
+  "fetchedAt": "2026-12-13T10:23:47.167Z",
   "teams": [
     {
       "position": 1,
@@ -33,12 +33,12 @@
       "name": "Windsor 1",
       "played": 11,
       "won": 6,
-      "drawn": 3,
-      "lost": 2,
-      "for": 31,
-      "against": 17,
-      "difference": 14,
-      "points": 21
+      "drawn": 2,
+      "lost": 3,
+      "for": 32,
+      "against": 19,
+      "difference": 13,
+      "points": 20
     },
     {
       "position": 4,
@@ -128,13 +128,13 @@
       "position": 11,
       "name": "Newbury & Thatcham 2",
       "played": 11,
-      "won": 2,
-      "drawn": 2,
+      "won": 3,
+      "drawn": 1,
       "lost": 7,
-      "for": 8,
-      "against": 25,
-      "difference": -17,
-      "points": 8
+      "for": 10,
+      "against": 26,
+      "difference": -16,
+      "points": 10
     },
     {
       "position": 12,
